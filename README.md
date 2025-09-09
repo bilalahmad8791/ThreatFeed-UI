@@ -7,7 +7,7 @@ It helps security analysts monitor and analyze Indicators of Compromise (IOCs) i
 
 ## 🔥 Preview
 
-[![ThreatFeed UI Preview](Screenshot.png)](Screenshot.png)
+[![ThreatFeed UI Preview](https://github.com/bilalahmad8791/ThreatFeed-UI/blob/main/Screenshot.png)
 
 
 ---
