@@ -1,123 +1,132 @@
-# Threat Intelligence Dashboard
+# ThreatFeed UI
 
-A professional cybersecurity threat intelligence monitoring platform built with Next.js, React, TypeScript, and TailwindCSS.
+A modern **Threat Intelligence Dashboard** built with **Next.js, React, TypeScript, and TailwindCSS**.  
+It helps security analysts monitor and analyze Indicators of Compromise (IOCs) in real-time with a professional interface and advanced filtering options.
 
-## Features
+---
+
+## 🔥 Preview
+
+![ThreatFeed UI Preview](public/preview.png)
+
+
+---
+
+## 🚀 Features
 
 ### Core Functionality
-- **Real-time Threat Intelligence Feeds**: Monitor IOCs from Blocklist.de, Spamhaus DROP, and Digitalside OSINT
-- **Advanced Filtering & Search**: Multi-criteria filtering with saved presets and intelligent search suggestions
-- **Interactive Dashboard**: Professional dark-themed interface optimized for security analysts
-- **Data Visualization**: Trend charts, severity distribution, and activity feeds
-- **Export Capabilities**: CSV/JSON export with customizable field selection
+- Real-time feeds from **Blocklist.de**, **Spamhaus DROP**, and **Digitalside OSINT**
+- Advanced multi-criteria filtering and intelligent search
+- Severity-based distribution charts and trend analysis
+- Export filtered data to **CSV/JSON**
+- Professional dark-themed dashboard for analysts
 
-### Technical Features
-- **Responsive Design**: Mobile-first approach with desktop enhancements
-- **Performance Optimized**: SWR for efficient data fetching and caching
-- **Error Handling**: Comprehensive error boundaries and loading states
-- **Accessibility**: WCAG AA compliant with proper ARIA labels
-- **Type Safety**: Full TypeScript implementation with strict typing
+### Technical Highlights
+- **Next.js 14 (App Router)** for hybrid rendering
+- **React 19** with concurrent features and modern hooks
+- **TypeScript** strict type safety
+- **TailwindCSS v4** for modern and responsive UI
+- **SWR** for optimized fetching, caching, and revalidation
+- **Recharts** for interactive charting
 
-## Architecture
+---
 
-### Frontend Stack
-- **Next.js 14**: App Router with server and client components
-- **React 19**: Modern hooks and concurrent features
-- **TypeScript**: Strict type checking and IntelliSense
-- **TailwindCSS v4**: Utility-first styling with semantic design tokens
-- **shadcn/ui**: Accessible component library
-- **Recharts**: Data visualization and charting
-
-### Data Management
-- **SWR**: Data fetching, caching, and synchronization
-- **Local Storage**: Persistent user preferences and filter presets
-- **Mock APIs**: Simulated threat intelligence feeds
-- **Real-time Updates**: Configurable auto-refresh intervals
-
-### Key Components
-- **Dashboard Layout**: Sidebar navigation with main content area
-- **IOC Table/Cards**: Sortable, filterable threat indicator displays
-- **Advanced Filters**: Multi-criteria filtering with saved presets
-- **Activity Feed**: Real-time threat intelligence updates
-- **Performance Metrics**: System health and reliability monitoring
-- **Configuration System**: Comprehensive settings management
-
-## Getting Started
+## 🛠️ Getting Started
 
 ### Prerequisites
-- Node.js 18+ 
-- npm or yarn package manager
+- Node.js 18+  
+- npm or yarn package manager  
 
 ### Installation
 
-1. **Clone the repository**
-   \`\`\`bash
-   git clone <repository-url>
-   cd threat-intelligence-dashboard
-   \`\`\`
+```bash
+# Clone the repository
+git clone https://github.com/bilalahmad8791/ThreatFeed-UI.git
+cd ThreatFeed-UI
 
-2. **Install dependencies**
-   \`\`\`bash
-   npm install
-   # or
-   yarn install
-   \`\`\`
+# Install dependencies
+npm install
+# or
+yarn install
 
-3. **Start development server**
-   \`\`\`bash
-   npm run dev
-   # or
-   yarn dev
-   \`\`\`
-
-4. **Open in browser**
-   Navigate to [http://localhost:3000](http://localhost:3000)
+# Start development server
+npm run dev
+# or
+yarn dev
+```
 
 ### Build for Production
 
-\`\`\`bash
+```bash
 npm run build
 npm start
-\`\`\`
+```
 
-## Usage
+---
 
-### Dashboard Navigation
-- **Main Dashboard**: Overview of threat intelligence with statistics and trends
-- **Settings Page**: Configure refresh intervals, display preferences, and notifications
-- **Advanced Filters**: Create and save custom filter presets
-- **Export Functions**: Download filtered data in multiple formats
+## 📐 Architecture
 
-### Configuration Options
-- **Auto Refresh**: Enable/disable automatic feed updates (1-60 minutes)
-- **Display Preferences**: Choose between table and card views
-- **Theme Settings**: Light, dark, or system theme
-- **Page Size**: Customize items per page (25-200)
-- **Notification Settings**: Configure alert preferences
+### Frontend Stack
+- **Next.js 14** → App Router with server & client components  
+- **React 19** → Concurrent rendering and hooks  
+- **TypeScript** → Strict typing and IntelliSense support  
+- **TailwindCSS v4** → Utility-first responsive design  
+- **shadcn/ui** → Accessible UI components  
+- **Recharts** → Data visualization  
 
-### Filtering & Search
-- **Basic Search**: Text-based search across IOC values and descriptions
-- **Advanced Syntax**: Use `type:ip`, `source:spamhaus`, `tag:malware` for targeted searches
-- **Multi-criteria Filters**: Combine type, source, severity, and date range filters
-- **Saved Presets**: Create and reuse common filter combinations
+### Data Management
+- **SWR** → Fetching, caching, revalidation  
+- **Local Storage** → Store preferences & filters  
+- **Mock APIs** → Simulated threat intelligence feeds  
+- **Real-time Updates** → Auto-refresh intervals  
 
-## API Endpoints
+---
 
-### IOCs Endpoint
-\`\`\`
-GET /api/iocs?limit=50&offset=0&type=ip&source=spamhaus
-POST /api/iocs (refresh feeds)
-\`\`\`
+## 📊 Key Components
+
+- **Dashboard Layout** → Sidebar + main content  
+- **IOC Table/Cards** → Sortable, filterable indicators  
+- **Severity Distribution** → Pie & trend charts  
+- **Activity Feed** → Real-time updates  
+- **Configuration Panel** → Theme, refresh rate, preferences  
+
+---
+
+## ⚙️ Usage
+
+### Navigation
+- **Dashboard** → Overview with charts & trends  
+- **Filters** → Create and save advanced presets  
+- **Settings** → Manage refresh, display, notifications  
+- **Export** → Download IOC data (CSV/JSON)  
+
+### Filtering
+- **Basic Search** → Quick keyword lookup  
+- **Advanced Syntax** → e.g., `type:ip source:spamhaus tag:malware`  
+- **Multi-criteria** → Type + Source + Severity + Date  
+- **Saved Presets** → Reuse common filters  
+
+---
+
+## 📡 API Endpoints
+
+### IOCs
+```http
+GET /api/iocs?limit=50&type=ip&source=spamhaus
+POST /api/iocs   # refresh feeds
+```
 
 ### Feeds Status
-\`\`\`
+```http
 GET /api/feeds
-\`\`\`
+```
 
-## Data Models
+---
+
+## 🗂️ Data Models
 
 ### IOC (Indicator of Compromise)
-\`\`\`typescript
+```ts
 interface IOC {
   id: string
   value: string
@@ -128,56 +137,64 @@ interface IOC {
   description?: string
   tags?: string[]
 }
-\`\`\`
+```
 
 ### Threat Feed
-\`\`\`typescript
+```ts
 interface ThreatFeed {
   source: string
   lastUpdated: string
   count: number
   status: 'active' | 'inactive' | 'error'
 }
-\`\`\`
+```
 
-## Performance Considerations
+---
 
-- **Efficient Rendering**: Virtualized tables for large datasets
-- **Smart Caching**: SWR with configurable cache duration
-- **Optimized Queries**: Server-side filtering and pagination
-- **Lazy Loading**: Components loaded on demand
-- **Error Boundaries**: Isolated error handling prevents cascade failures
+## ⚡ Performance
 
-## Security Features
+- Virtualized tables for large datasets  
+- Smart caching with SWR  
+- Server-side pagination & filtering  
+- Lazy loaded components  
+- Error boundaries for safe rendering  
 
-- **Input Validation**: All user inputs sanitized and validated
-- **XSS Protection**: Proper escaping of dynamic content
-- **CSRF Protection**: Built-in Next.js security features
-- **Content Security Policy**: Restrictive CSP headers
-- **Secure Headers**: HSTS, X-Frame-Options, etc.
+---
 
-## Browser Support
+## 🔒 Security Features
 
-- Chrome 90+
-- Firefox 88+
-- Safari 14+
-- Edge 90+
+- Input validation & sanitization  
+- XSS protection  
+- CSRF protection (Next.js built-in)  
+- Secure headers (HSTS, CSP, etc.)  
 
-## Contributing
+---
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+## 🌍 Browser Support
 
-## License
+- Chrome 90+  
+- Firefox 88+  
+- Safari 14+  
+- Edge 90+  
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+---
 
-## Acknowledgments
+## 🤝 Contributing
 
-- **shadcn/ui**: Beautiful and accessible component library
-- **Recharts**: Powerful charting library for React
-- **Lucide Icons**: Comprehensive icon set
-- **Vercel**: Deployment and hosting platform
+1. Fork the repo  
+2. Create a feature branch → `git checkout -b feature/new-feature`  
+3. Commit → `git commit -m 'Add new feature'`  
+4. Push → `git push origin feature/new-feature`  
+5. Open a Pull Request  
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.  
+
+```
+MIT License
+
+Copyright (c) 2025 Bilal Ahmad
+```
